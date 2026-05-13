@@ -27,12 +27,12 @@ export const HERO = {
 
 export const HERO_STATS = [
     {
-        value: '3',
-        label: 'Startup/product building DVstreetline, WTG-Nicosia and Eventapulse',
+        value: '4',
+        label: 'Startups & products in flight — Juthoor, Eventapulse, DVstreetline and WTG-Nicosia',
     },
     {
         value: '+100',
-        label: 'more then a hundred hours of coding experience in React Native, Flask, and JavaScript',
+        label: 'hours of shipping experience in React Native, Next.js, Flask and TypeScript',
     },
     {
         value: '1',
@@ -46,8 +46,8 @@ export const ABOUT = {
     introLabel: 'This is me.',
     nameLine: "Hi, I'm Youssef.",
     paragraphs: [
-        "I'm a first-year MIS student based in Nicosia, passionate about learning by building. I've launched early-stage projects that blend entrepreneurship with full-stack development, shipping web and mobile apps, coordinating teams, and supporting business planning.",
-        "I'm currently working as a Developer at Eventapulse, building a React Native (Expo) venue discovery app with TypeScript and Stripe payments. I code with OpenAI Codex as my AI assistant. I also bring strong communication skills through MUN leadership and disciplined performance through competitive boxing.",
+        "I'm a first-year MIS student based in Nicosia, passionate about learning by building. I've co-founded four early-stage projects that blend entrepreneurship with full-stack development — shipping web and mobile apps, coordinating teams, and running marketing.",
+        "Right now I'm building Juthoor, a free Palestinian roots & genealogy platform with a 3D Arabic family tree and an archive of 263+ ancestral villages, and Eventapulse, a React Native event-discovery app for Cyprus where I also lead AI-driven marketing — producing ads, brand visuals and short-form video with Higgsfield and NanoBanana Pro. I code with OpenAI Codex as my AI assistant, and bring communication from MUN leadership and discipline from competitive boxing.",
     ],
 };
 
@@ -95,23 +95,50 @@ export const MY_STACK = {
 
 export const PROJECTS: IProject[] = [
     {
-        title: 'Eventapulse - Event Venue Discovery App',
+        title: 'Juthoor - Palestinian Roots & Genealogy Platform',
+        slug: 'juthoor',
+        year: 2026,
+        description:
+            "Juthoor is a free, ad-free digital platform I'm co-building to reconnect the 15.2M-strong global Palestinian diaspora through interconnected family trees. The product is centred on three tools: a 3D Arabic family-tree builder, a unified master tree linking all Palestinian families, and an archive documenting 263+ ancestral villages with geographic coordinates. Projected public launch in 2026.",
+        role: 'Co-Founder & Developer',
+        techStack: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vercel'],
+        caseStudy: {
+            problem:
+                'Build a culturally-sensitive, large-scale genealogy platform that lets diaspora users trace their lineage from a single name back to their ancestral villages — across language, geography, and generations.',
+            approach:
+                'Owning end-to-end product direction: architecture, UI/UX, data modelling, and content sourcing for the village archive. Designing a 3D Arabic-first family-tree experience and the master-tree merge logic that connects independent users into one shared lineage graph.',
+            outcome: 'In development — projected 2026 public launch.',
+        },
+        liveUrl: 'https://juthoor.app/',
+        images: [],
+    },
+    {
+        title: 'Eventapulse - Event Discovery App for Cyprus',
         slug: 'eventapulse',
         year: 2025,
         description:
-            "Eventapulse is a venue discovery mobile app I'm building to help users find and book the best event venues quickly. I'm developing it with React Native (Expo) and TypeScript, integrating Stripe payments, and working on backend services that support listings, booking flow, and user experience.",
-        role: 'Developer (React Native)',
-        techStack: ['React Native', 'Expo', 'TypeScript', 'Stripe', 'Backend APIs'],
+            "Eventapulse is an event-discovery mobile app I co-founded to help users find and explore the best events in Cyprus. I'm building it with React Native (Expo) and TypeScript and also leading marketing — producing AI-generated ad creative, brand visuals and short-form video using Higgsfield, NanoBanana Pro and other generative tools, and shipping campaigns end-to-end from concept through delivery.",
+        role: 'Co-Founder, Developer & Marketing Lead',
+        techStack: [
+            'React Native',
+            'Expo',
+            'TypeScript',
+            'Stripe',
+            'Higgsfield',
+            'NanoBanana Pro',
+            'AI Ad Creative',
+        ],
         caseStudy: {
             problem:
-                'Integrating the backend with the mobile app while keeping the admin workflow and booking flow in sync.',
+                'Launch an event-discovery product for the Cyprus market while producing the creative volume needed to grow it — without a full marketing team.',
             approach:
-                'Designed the system architecture across frontend, backend, and admin dashboard. Built the admin dashboard and connected it to backend APIs and the mobile app. Implemented payment flows using TypeScript and Stripe APIs, and I am currently integrating additional services.',
-            outcome: 'In progress - core integration and dashboard workflows.',
+                'Designed the system architecture across frontend, backend, and admin dashboard. Built the React Native app and admin dashboard, integrated Stripe payment flows, and stood up the marketing engine — generating ads, brand visuals and short-form video with Higgsfield and NanoBanana Pro and running campaigns end-to-end.',
+            outcome: 'Live at eventapulse.com — core integration and marketing engine in production.',
         },
         thumbnail: '/projects/custom/eventapulse.jpg',
         longThumbnail: '/projects/custom/eventapulse.jpg',
         images: ['/projects/custom/eventapulse.jpg'],
+        liveUrl: 'https://eventapulse.com/',
         sourceCode: 'https://github.com/yossefbouz/EventPulse',
     },
     {
@@ -219,8 +246,13 @@ export const CERTIFICATES: ICertificate[] = [
 
 export const MY_EXPERIENCE = [
     {
-        title: 'Co-Founder Developer (React Native)',
-        company: 'Eventapulse',
+        title: 'Co-Founder & Developer',
+        company: 'Juthoor (juthoor.app)',
+        duration: '2025 - Present',
+    },
+    {
+        title: 'Co-Founder, Developer & Marketing Lead',
+        company: 'Eventapulse (eventapulse.com)',
         duration: '2025 - Present',
     },
     {
