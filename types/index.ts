@@ -33,6 +33,18 @@ export interface IProject {
     slug: string;
     liveUrl?: string;
     sourceCode?: string;
+    links?: { label: string; url: string }[];
+}
+
+export interface IPublication {
+    title: string;
+    authors: string;
+    venue: string;
+    year: number;
+    status: string;
+    summary: string;
+    url?: string;
+    urlLabel?: string;
 }
 
 export interface ICertificate {

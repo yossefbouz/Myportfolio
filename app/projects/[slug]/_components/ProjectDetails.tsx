@@ -147,6 +147,23 @@ const ProjectDetails = ({ project }: Props) => {
                             </div>
                         </div>
 
+                        {project.links && project.links.length > 0 && (
+                            <div className="fade-in-later flex flex-wrap gap-3 mx-auto mb-10 max-w-[635px]">
+                                {project.links.map((link) => (
+                                    <a
+                                        key={link.url}
+                                        href={link.url}
+                                        target="_blank"
+                                        rel="noreferrer noopener"
+                                        className="inline-flex items-center gap-2 border border-muted-foreground/40 px-4 py-2 text-sm uppercase tracking-wide hover:border-primary hover:text-primary transition-colors"
+                                    >
+                                        {link.label}
+                                        <ExternalLink size={16} />
+                                    </a>
+                                ))}
+                            </div>
+                        )}
+
                         <div className="max-w-[635px] space-y-7 pb-20 mx-auto">
                             <div className="fade-in-later">
                                 <p className="text-muted-foreground font-anton mb-3">

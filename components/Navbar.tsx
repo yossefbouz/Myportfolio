@@ -31,6 +31,10 @@ const MENU_LINKS = [
         url: '/#selected-projects',
     },
     {
+        name: 'Publications',
+        url: '/#publications',
+    },
+    {
         name: 'Certificates',
         url: '/#certificates',
     },
