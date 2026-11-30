@@ -162,6 +162,46 @@ export const PROJECTS: IProject[] = [
         ],
     },
     {
+        title: 'Ena - AI Back-Office Agent (BoC Fintech Hackathon 7.0)',
+        slug: 'ena',
+        year: 2026,
+        description:
+            "Ena (Greek for \"one\") is an AI agent for a micro-business's back office, built in 48 hours with a team of three at the Bank of Cyprus Fintech Hackathon 7.0 in Nicosia (27-29 Nov 2026). It receives supplier invoices through Jinius, pays them from the owner's Bank of Cyprus account through bocAPI, matches JCC card sales in the books, forecasts cash eight weeks ahead and, before a lean week, sets money aside for the loan instalment or offers a Digital Business Loan. The owner sets a limit: Ena pays on its own below it, asks above it, and leaves a receipt for every action. I pitched Ena on stage.",
+        role: 'Pitch Lead, Front-End & Product',
+        techStack: [
+            'Python',
+            'FastAPI',
+            'Claude Agent SDK',
+            'MCP',
+            'React 19',
+            'TypeScript',
+            'Vite',
+            'bocAPI',
+            'Jinius API',
+            'JCC',
+        ],
+        caseStudy: {
+            problem:
+                'A bakery or barber owner pays supplier invoices from a phone, does the books at night and finds out cash is short when a payment bounces.',
+            approach:
+                "Code decides, the AI explains: the limit check, amounts and eligibility are deterministic rules, and the LLM only restates the figures they return. I interviewed local business owners to set the limits and the story, built the owner's dashboard on top of the chat, wrote the deck and script, and gave the 4-minute pitch with a live demo. The bakery is synthetic, payments ran on the Bank of Cyprus sandbox with test money, and the loan offer is simulated since the sandbox has no lending API.",
+            outcome:
+                'A working end-to-end demo across bocAPI, Jinius and JCC sandboxes, pitched to the jury on 29 Nov 2026.',
+        },
+        thumbnail: '/projects/custom/ena.png',
+        longThumbnail: '/projects/custom/ena.png',
+        images: [
+            '/projects/custom/ena.png',
+            '/projects/custom/ena-how-it-works.png',
+        ],
+        links: [
+            {
+                label: 'BoC Fintech Hackathon',
+                url: 'https://bochackathon.net',
+            },
+        ],
+    },
+    {
         title: 'Cap Grill - Restaurant Website, QR Menu & Manager Dashboard',
         slug: 'cap-grill',
         year: 2026,
