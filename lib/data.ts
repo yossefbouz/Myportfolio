@@ -192,8 +192,12 @@ export const PROJECTS: IProject[] = [
         longThumbnail: '/projects/custom/ena.png',
         images: [
             '/projects/custom/ena.png',
+            '/projects/custom/ena-demo.jpg',
             '/projects/custom/ena-how-it-works.png',
+            '/projects/custom/ena-architecture.png',
+            '/projects/custom/ena-jinius.png',
         ],
+        logo: '/projects/custom/ena-logo.svg',
         links: [
             {
                 label: 'BoC Fintech Hackathon',
