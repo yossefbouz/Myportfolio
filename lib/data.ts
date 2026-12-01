@@ -198,8 +198,9 @@ export const PROJECTS: IProject[] = [
             '/projects/custom/ena-jinius.png',
         ],
         logo: '/projects/custom/ena-logo.svg',
-        liveUrl: 'https://youtu.be/B9MKWV-Sd6E',
+        liveUrl: 'https://ena-demo.onrender.com',
         links: [
+            { label: 'Live demo', url: 'https://ena-demo.onrender.com' },
             { label: 'Demo video', url: 'https://youtu.be/B9MKWV-Sd6E' },
             {
                 label: 'BoC Fintech Hackathon',
